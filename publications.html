@@ -3,71 +3,170 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Scientific publications and book by Chaabelasri Elmiloud, in fluid mechanics, heat transfer and numerical methods.">
     <title>Publications - Pr. Chaabelasri</title>
     <link rel="stylesheet" href="styles.css">
     <script src="scripts.js" defer></script>
+    <style>
+        .publication-intro {
+            max-width: 900px;
+            margin: 0 auto 2rem;
+            line-height: 1.7;
+        }
+        .publication-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0 2rem;
+        }
+        .publication-stat {
+            padding: 1.2rem;
+            border: 1px solid rgba(128, 128, 128, .25);
+            border-radius: 10px;
+            text-align: center;
+        }
+        .publication-stat strong {
+            display: block;
+            font-size: 2rem;
+            line-height: 1.2;
+            margin-bottom: .35rem;
+        }
+        .publication-stat span {
+            font-size: .95rem;
+        }
+        .book-content {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+        }
+        .book-cover {
+            width: 180px;
+            max-width: 32%;
+            height: auto;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+        .book-description {
+            line-height: 1.7;
+        }
+        .book-title {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        .scopus-link {
+            display: inline-block;
+            margin-top: .5rem;
+            font-weight: 600;
+        }
+        .research-topics {
+            line-height: 1.9;
+            padding-left: 1.25rem;
+        }
+        @media (max-width: 600px) {
+            .book-content { flex-direction: column; }
+            .book-cover { width: 150px; max-width: 70%; }
+        }
+    </style>
 </head>
-<body>
-    <!-- Bouton pour le menu mobile -->
+<body id="top">
     <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-   <nav>
+    <nav>
         <div>
             <h2>Pr. Chaabelasri</h2>
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="recherche.html">Research</a></li>
-                <li><a href="publications.html">Publications</a></li>
+                <li><a href="publications.html" aria-current="page">Publications</a></li>
                 <li><a href="people.html">People</a></li>
                 <li><a href="codes.html">Codes</a></li>
- 				<li><a href="cours.html">Courses [Fr]</a></li>
+                <li><a href="cours.html">Courses [Fr]</a></li>
             </ul>
         </div>
         <div class="nav-footer">
-            <p>&copy; 2025 Pr. Chaabelasri</p>
+            <p>&copy; 2026 Pr. Chaabelasri</p>
         </div>
     </nav>
-   
+
     <main>
         <header class="intro">
             <h1>Chaabelasri Elmiloud</h1>
             <p>Professor at the Department of Physics<br><span class="institution">Mohammed Premier University</span></p>
             <p>Fluid Mechanics, Heat Transfer, Numerical Methods, Scientific Computing</p>
         </header>
+
         <section class="container">
-			<h2>Publications</h2>
-            <!-- Premier bloc : Titre et image de la préface -->
+            <h2>Scientific Publications</h2>
+            <div class="publication-intro">
+                <p>
+                    My research focuses on the development and application of numerical
+                    approaches to problems in fluid mechanics and heat transfer. My
+                    publications address, in particular, shallow-water flows, pollutant
+                    transport, meshless numerical methods, and thermal modelling.
+                </p>
+            </div>
+
+            <div class="publication-stats" aria-label="Publication statistics">
+                <div class="publication-stat">
+                    <strong>57</strong>
+                    <span>Publications indexed in Scopus</span>
+                </div>
+                <div class="publication-stat">
+                    <strong>42</strong>
+                    <span>Publications over the last six years</span>
+                </div>
+            </div>
+
             <article class="block">
-                <h2>Books [Fr]</h2>
-                <div class="preface-content">
-                    <img src="y_Book.jpg" alt="Image de la préface" class="preface-image">                   
-					<p>
-					<span class="bookTitle">Hydrodynamique de quelques milieux littoraux peu profonds marocains et leur pollution, approche numérique
-                    </span><br /><br />
-					Cet ouvrage est une présentation et application d'un modèle numérique, 
-					que nous avons développé, basé sur les équations de Saint-Venant pour le traitement des écoulements d'eau peu profonde résolues par la méthode des volumes finis. La méthode est utilisée pour la simulation de l'hydrodynamique de la lagune de Nador située au nord 
-					du Maroc et un problème de transport d'un polluant non-actif dans la baie de Tanger (Maroc).</p>
+                <h2>Research topics</h2>
+                <ul class="research-topics">
+                    <li>Fluid mechanics and shallow-water hydrodynamics</li>
+                    <li>Pollutant transport and diffusion in aquatic environments</li>
+                    <li>Meshless methods, including RBF-FD</li>
+                    <li>Heat transfer, energy efficiency, and phase change materials</li>
+                    <li>Numerical methods and scientific computing</li>
+                </ul>
+            </article>
+
+            <article class="block">
+                <h2>Books</h2>
+                <div class="book-content">
+                    <img src="y_Book.jpg"
+                         alt="Preface of the book Hydrodynamique de quelques milieux littoraux peu profonds marocains et leur pollution, approche numérique"
+                         class="book-cover">
+                    <div class="book-description">
+                        <span class="book-title">
+                            Hydrodynamique de quelques milieux littoraux peu profonds marocains
+                            et leur pollution, approche numérique
+                        </span>
+                        <p>
+                            Cet ouvrage présente l'application d'un modèle numérique développé
+                            à partir des équations de Saint-Venant, pour la simulation des
+                            écoulements en eau peu profonde à l'aide de la méthode des volumes
+                            finis. Le modèle est appliqué à l'étude de l'hydrodynamique de la
+                            lagune de Nador, au nord du Maroc, ainsi qu'à un problème de transport
+                            d'un polluant non actif dans la baie de Tanger.
+                        </p>
+                    </div>
                 </div>
             </article>
 
-            <!-- Deuxième bloc : Liste des articles publiés avec numérotation décroissante -->
             <article class="block">
-                <h2>Published papers</h2>
-                To access the full list of my publications, please refer to <a href="https://www.scopus.com/authid/detail.uri?authorId=25627159700" class="profile">my profile</a> on the Scopus database.		
-            </article>									
+                <h2>Journal articles and conference papers</h2>
+                <p>
+                    The complete and up-to-date bibliographic record of my publications
+                    is available through my author profile in the Scopus database.
+                </p>
+                <p>
+                    <a class="profile scopus-link"
+                       href="https://www.scopus.com/authid/detail.uri?authorId=25627159700"
+                       target="_blank" rel="noopener noreferrer">
+                        View my complete publication list on Scopus
+                    </a>
+                </p>
+            </article>
         </section>
     </main>
 </body>
-
 </html>
-
-
-
-
-
-
-
-
-
-
-
