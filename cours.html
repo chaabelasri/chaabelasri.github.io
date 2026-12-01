@@ -1,13 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cours[Fr] - Pr. Chaabelasri</title>
     <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .course-directory .directory-intro { margin-bottom: 1.25rem; }
+        .course-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+        .course-group { padding: 1.1rem 1.25rem; border: 1px solid rgba(128,128,128,.28); border-radius: 10px; }
+        .course-group h3 { margin-top: 0; }
+        .course-group h4 { margin: 1rem 0 .35rem; }
+        .course-group ul { margin-top: .35rem; padding-left: 1.2rem; }
+        .course-group li { margin: .45rem 0; }
+        .course-level { display: inline-block; margin-left: .35rem; font-size: .82em; opacity: .75; }
+        .course-group-note { background: rgba(128,128,128,.06); }
+        .availability-note { color: #9a6500; font-size: .9em; font-style: italic; }
+        .back-to-top { margin-left: .45rem; white-space: nowrap; font-size: .62em; font-weight: normal; color: darkorange; text-decoration: none; }
+        .back-to-top:hover { text-decoration: underline; }
+        main > .container:not(.course-directory) { scroll-margin-top: 1rem; }
+    </style>
     <script src="scripts.js" defer></script>
 </head>
-<body>
+<body id="top">
     <!-- Bouton pour le menu mobile -->
     <button class="menu-toggle" aria-label="Toggle menu">☰</button>
 
@@ -32,30 +48,38 @@
     <main>
         <header class="intro">
             <h1>Chaabelasri Elmiloud</h1>
-            <p>Professor at the Department of Physics<br><span class="institution">Mohammed Premier University</span></p>
-            <p>Fluid Mechanics, Heat Transfer, Numerical Methods, Scientific Computing</p>
+            <p>Enseignant-chercheur au Département de Physique<br><span class="institution">Université Mohammed Premier – Faculté des Sciences, Oujda</span></p>
+            <p>Mécanique des fluides, transferts thermiques, méthodes numériques et calcul scientifique</p>
         </header>
-		<section class="container">
-		<article class="block">
-			<h2 style="text-align: center;">Mes cours</h2>
-			<div id="faculte">
-				<ul>
-					<li><span style="color:#00B8D9">FS Oujda - </span><a href="#anal">Mécanique Analytique [SMP S5]</a></li>
-					<li><span style="color:#00B8D9">FS Oujda - </span><a href="#solide">Mécanique du solide [SMA S3]</a></li>
-					<li><span style="color:#00B8D9">FS Oujda - </span><a href="#programmation">Programmation en langage FORTRAN [Master S1]</a></li>
-					<li><span style="color:#00B8D9">FS Oujda - </span><a href="#calcul">Calcul scientifique et Analyse numérique [Master S2]</a></li>
-					<li><span style="color:#00B8D9">FS Oujda - </span><a href="#optique">Optique géométrique [PC S2]</a></li>					
-					<li><span style="color:#1E3A5F">ENSA Alhociema -</span><a href="#">Cours 1</a></li>
-					<li><span style="color:#1E3A5F">ENSA Alhociema -</span><a href="#">Cours 2</a></li>
-					<li><span style="color:#1E3A5F">ENSA Alhociema -</span><a href="#">Cours 3</a></li>
-					<li><span style="color:#1E3A5F">ENSA Alhociema -</span><a href="#">Cours 4</a></li>
-					<li><span style="color:#FBC02D">ESEF Oujda -</span><a href="#">Cours 1</a></li>
-				</ul>		
-			</div>
-		</article>
-		</section>
+		<section class="container course-directory">
+            <article class="block">
+                <h2>Mes enseignements</h2>
+                <p class="directory-intro">Accédez directement aux supports de cours, travaux dirigés, travaux pratiques, codes et sujets d'examens disponibles.</p>
+                <div class="course-groups">
+                    <div class="course-group">
+                        <h3>Faculté des Sciences – Oujda</h3>
+                        <h4>Licence</h4>
+                        <ul>
+                            <li><a href="#anal">Mécanique analytique <span class="course-level">SMP – S5</span></a></li>
+                            <li><a href="#solide">Mécanique du solide <span class="course-level">SMA – S3</span></a></li>
+                            <li><a href="#optique">Optique géométrique <span class="course-level">PC – S2</span></a></li>
+                        </ul>
+                        <h4>Master</h4>
+                        <ul>
+                            <li><a href="#programmation">Programmation en langage FORTRAN <span class="course-level">Master – S1</span></a></li>
+                            <li><a href="#calcul">Calcul scientifique et analyse numérique <span class="course-level">Master – S2</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="course-group course-group-note">
+                        <h3>Autres établissements</h3>
+                        <p>Des ressources pédagogiques pour l'ENSA Al Hoceima et l'ESEF Oujda seront ajoutées progressivement lorsqu'elles seront disponibles.</p>
+                        <span class="availability-note">Ressources en cours de mise en ligne</span>
+                    </div>
+                </div>
+            </article>
+        </section>
         <section class="container">
-			<h2  id="anal">Mécanique Analytique <a href="#top" style="color:darkorange; font-size:0.7em;">[Retour en haut]</a></h2>
+			<h2  id="anal">Mécanique Analytique <a class="back-to-top" href="#top" aria-label="Retour en haut de page">↑ Haut de page</a></h2>
 	        <article class="block">
 		<p> Ce module de licence SMP S5 constitue une étape charnière dans la formation du physicien : il reformule les lois de la mécanique classique dans un cadre mathématique plus puissant et plus général que celui de Newton. En introduisant les coordonnées généralisées, le principe de moindre action et les formalismes de Lagrange et d'Hamilton, la mécanique analytique permet de traiter des systèmes mécaniques complexes — soumis à des liaisons, évoluant dans des espaces courbes ou possédant de nombreux degrés de liberté — avec une élégance et une efficacité que l'approche vectorielle newtonienne ne peut pas offrir. Au-delà de la mécanique classique, ce formalisme constitue le langage fondateur de la mécanique quantique, de la théorie des champs et de la physique théorique moderne : les équations d'Euler-Lagrange et les équations canoniques d'Hamilton se retrouvent au cœur de la physique contemporaine, de la relativité générale à la physique des particules. Ce cours développe progressivement les outils essentiels — calcul variationnel, multiplicateurs de Lagrange, crochets de Poisson — en s'appuyant sur de nombreux exemples concrets issus de la mécanique du point et du solide.
 			</p>    
@@ -177,26 +201,21 @@
 			
         </section>
 <section class="container">
-    <h2  id="solide">Mécanique du solide <a href="#top" style="color:darkorange; font-size:0.7em;">[Retour en haut]</a></h2>
+    <h2  id="solide">Mécanique du solide <a class="back-to-top" href="#top" aria-label="Retour en haut de page">↑ Haut de page</a></h2>
     <article class="block">
 		<p>Ce module de licence SMP S3 est consacré à l'étude du comportement mécanique des solides indéformables, ou solides rigides, soumis à des actions mécaniques extérieures. Contrairement à la mécanique du point matériel, le solide possède une extension spatiale et une distribution de masse qui introduisent de nouveaux concepts fondamentaux : le torseur cinématique, le torseur des efforts, le tenseur d'inertie et le moment cinétique d'un corps étendu. Le formalisme des torseurs, outil central de ce cours, offre un cadre unifié et élégant pour décrire à la fois le mouvement (translation et rotation) et les actions mécaniques (forces et moments) appliquées au solide. Les équations de la dynamique du solide — dérivées des théorèmes de la résultante et du moment dynamique — permettent d'analyser une large gamme de situations physiques : rotation autour d'un axe fixe, mouvement de précession, équilibre de structures, et bien d'autres. Ce cours constitue un passage obligé vers la mécanique des milieux continus, la résistance des matériaux et la mécanique analytique, et trouve des applications directes en génie mécanique, en robotique et en physique des systèmes articulés. </p>
-        <h2>Slides en PDF disponibles</h2>
+        <h2>Chapitres du cours</h2>
         <ul>
             <li>
-                Chapitre 1 : Préliminaires
-            </li>
+                Chapitre 1 : Préliminaires <span class="availability-note">— PDF à ajouter</span></li>
             <li>
-                Chapitre 2 : Les torseurs
-            </li>
+                Chapitre 2 : Les torseurs <span class="availability-note">— PDF à ajouter</span></li>
             <li>
-                Chapitre 3 : Cinématique du solide
-            </li>
+                Chapitre 3 : Cinématique du solide <span class="availability-note">— PDF à ajouter</span></li>
             <li>
-                Chapitre 4 : Cinétique du solide
-            </li>
+                Chapitre 4 : Cinétique du solide <span class="availability-note">— PDF à ajouter</span></li>
             <li>
-                Chapitre 5 : Dynamique du solide
-            </li>
+                Chapitre 5 : Dynamique du solide <span class="availability-note">— PDF à ajouter</span></li>
         </ul>
 
         <h2>Support de cours</h2>
@@ -211,21 +230,21 @@
         <ul>
             <li>
                 Série 1 : Énoncé
-                <a href="#" target="_blank" class="pdf-link">PDF</a>
+                <span class="availability-note">PDF à ajouter</span>
                 - Correction
-                <a href="#" target="_blank" class="pdf-link">PDF</a>
+                <span class="availability-note">PDF à ajouter</span>
             </li>
             <li>
                 Série 2 : Énoncé
-                <a href="#" target="_blank" class="pdf-link">PDF</a>
+                <span class="availability-note">PDF à ajouter</span>
                 - Correction
-                <a href="#" target="_blank" class="pdf-link">PDF</a>
+                <span class="availability-note">PDF à ajouter</span>
             </li>
             <li>
                 Série 3 : Énoncé
-                <a href="#" target="_blank" class="pdf-link">PDF</a>
+                <span class="availability-note">PDF à ajouter</span>
                 - Correction
-                <a href="#" target="_blank" class="pdf-link">PDF</a>
+                <span class="availability-note">PDF à ajouter</span>
             </li>
         </ul>
 
@@ -235,7 +254,7 @@
     </article>
 </section>
 <section class="container">
-    <h2  id="programmation">Programmation en langage FORTRAN <a href="#top" style="color:darkorange; font-size:0.7em;">[Retour en haut]</a></h2>
+    <h2  id="programmation">Programmation en langage FORTRAN <a class="back-to-top" href="#top" aria-label="Retour en haut de page">↑ Haut de page</a></h2>
     <article class="block">
 	        <p>
             Ce module de Master M1 introduit les étudiants en physique à la programmation scientifique à travers le langage FORTRAN (<em>FORmula TRANslation</em>), l'un des premiers langages de haut niveau et qui demeure, plus de six décennies après sa création, une référence incontournable dans le calcul scientifique et la simulation numérique. FORTRAN a été spécialement conçu pour les applications mathématiques et physiques intensives : ses compilateurs produisent un code machine extrêmement optimisé, ce qui lui confère des performances souvent supérieures à celles de Python, Java ou même C++ pour les calculs en virgule flottante et le traitement de grands tableaux. La gestion native des tableaux multidimensionnels, la vectorisation automatique, le support du parallélisme via OpenMP et MPI, ainsi qu'une arithmétique en double précision parfaitement maîtrisée en font le choix privilégié dans des domaines tels que la mécanique des fluides numérique, la météorologie, l'astrophysique, la physique des plasmas et la modélisation climatique. De nombreux codes de simulation mondialement utilisés — comme LAPACK, BLAS ou les grands modèles de prévision météorologique — sont écrits en FORTRAN, ce qui justifie pleinement son enseignement dans un cursus de physique orienté vers la recherche et le calcul intensif.
@@ -319,10 +338,10 @@
                         <a href="https://drive.google.com/file/d/158T4WbNJvin87aOUh1JSGyNAxX6j5LEq/view?usp=share_link" target="_blank" class="pdf-link">PDF</a>
                     </li>
                     <li>
-                        Résolution d'un système linéaire (inversion matrice carrée) : en cours...
+                        Résolution d'un système linéaire (inversion matrice carrée) : <span class="availability-note">document à venir</span>
                     </li>
                     <li>
-                        Interpolation d'une fonction (Méthode de Lagrange) : en cours...
+                        Interpolation d'une fonction (Méthode de Lagrange) : <span class="availability-note">document à venir</span>
                     </li>
                     <li>
                         Résolution d'une équation différentielle :
@@ -343,7 +362,7 @@
     </article>
 </section>
 <section class="container">
-    <h2 id="calcul">Calcul scientifique et Analyse numérique <a href="#top" style="color:darkorange; font-size:0.7em;">[Retour en haut]</a></h2>
+    <h2 id="calcul">Calcul scientifique et Analyse numérique <a class="back-to-top" href="#top" aria-label="Retour en haut de page">↑ Haut de page</a></h2>
     <article class="block">
 
         <p>
@@ -370,7 +389,7 @@
             <li>Résolution des équations différentielles ordinaires
                 <a href="https://drive.google.com/file/d/1FFU2sXV2XptT9Zm9c8VfKM9ctcwjr0nN/view?usp=sharing" target="_blank" class="pdf-link">PDF</a>
             </li>
-            <li>Résolution des équations aux dérivées partielles – PDF à venir</li>
+            <li>Résolution des équations aux dérivées partielles <span class="availability-note">— PDF à venir</span></li>
         </ul>
 
         <h2>Polycopiés de cours</h2>
@@ -382,8 +401,8 @@
 
         <h2>Travaux pratiques</h2>
         <ul>
-            <li><a href="https://drive.google.com/file/d/1FFXH09CNPQ0E3saUixEP0TqyC3_ij7t2/view?usp=sharing" target="_blank" class="pdf-link">Fiche 1</a> – Fiche 2 (à venir)</li>
-            <li>Solutions fiche 1 – fiche 2 (à venir)</li>
+            <li><a href="https://drive.google.com/file/d/1FFXH09CNPQ0E3saUixEP0TqyC3_ij7t2/view?usp=sharing" target="_blank" class="pdf-link">Fiche 1</a> – <span class="availability-note">Fiche 2 — à venir</span></li>
+            <li>Solutions : <span class="availability-note">fiches 1 et 2 — à venir</span></li>
         </ul>
 
         <h2>Codes Matlab</h2>
@@ -406,9 +425,9 @@
             <li>ODE Euler
                 <a href="https://drive.google.com/file/d/1FTuqU_7QJqBMPdxQpoCP-_Ql-ndyVpYe/view?usp=sharing" target="_blank" class="pdf-link">Zip files</a>
             </li>
-            <li>ODE Runge-Kutta (2 et 4) – Zip files à venir</li>
-            <li>EDP Différences finies – Zip files à venir</li>
-            <li>EDP Fonctions à base radiale – Zip files à venir</li>
+            <li>ODE Runge-Kutta (2 et 4) <span class="availability-note">— fichiers ZIP à venir</span></li>
+            <li>EDP Différences finies <span class="availability-note">— fichiers ZIP à venir</span></li>
+            <li>EDP Fonctions à base radiale <span class="availability-note">— fichiers ZIP à venir</span></li>
         </ul>
 
         <p class="remark">
@@ -418,7 +437,7 @@
     </article>
 </section>
   <section class="container">
-    <h2 id="optique">TD d'optique géométrique <a href="#top" style="color:darkorange; font-size:0.7em;">[Retour en haut]</a></h2>
+    <h2 id="optique">TD d'optique géométrique <a class="back-to-top" href="#top" aria-label="Retour en haut de page">↑ Haut de page</a></h2>
     <article class="block">
 
         <p>
