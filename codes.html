@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research - Pr. Chaabelasri</title>
+    <meta name="description" content="Scientific computing codes developed by Pr. Chaabelasri for shallow water flows, fluid mechanics and heat transfer.">
+    <title>Scientific Codes - Pr. Chaabelasri</title>
     <link rel="stylesheet" href="styles.css">
     <script src="scripts.js" defer></script>
 </head>
 <body>
-    <!-- Bouton pour le menu mobile -->
-    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    <!-- Mobile navigation button -->
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
 
     <nav>
         <div>
@@ -18,31 +19,103 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="recherche.html">Research</a></li>
-				<li><a href="publications.html">Publications</a></li>
+                <li><a href="publications.html">Publications</a></li>
                 <li><a href="people.html">People</a></li>
-                <li><a href="codes.html">Codes</a></li>
-				<li><a href="cours.html">Courses [Fr]</a></li>
+                <li><a href="codes.html" aria-current="page">Codes</a></li>
+                <li><a href="cours.html">Courses [Fr]</a></li>
             </ul>
         </div>
         <div class="nav-footer">
             <p>&copy; 2025 Pr. Chaabelasri</p>
         </div>
     </nav>
-    
+
     <main>
         <header class="intro">
             <h1>Chaabelasri Elmiloud</h1>
             <p>Professor at the Department of Physics<br><span class="institution">Mohammed Premier University</span></p>
             <p>Fluid Mechanics, Heat Transfer, Numerical Methods, Scientific Computing</p>
         </header>
+
         <section class="container">
             <article class="block">
-                <h2>Codes</h2>
-				<p><span class="year">1- </span> 
-				   <span class="title">Title</span><br>
-				   <span class="institution">Description...</span>
-				</p>
+                <h2>Scientific Computing Codes</h2>
+                <p>
+                    This page presents a selection of numerical codes developed as part of my research
+                    activities in computational fluid mechanics, free-surface flows and heat transfer.
+                    These tools are designed to investigate physical models governed by partial
+                    differential equations, implement and assess numerical methods, and study
+                    challenging configurations that arise in fluid mechanics and energy applications.
+                </p>
             </article>
+
+            <article class="block">
+                <h2>1. 2DFVSW – Two-Dimensional Finite-Volume Shallow Water Model</h2>
+                <p>
+                    <span class="title">2DFVSW</span> is a numerical code designed for the simulation
+                    of two-dimensional free-surface flows governed by the Saint-Venant (shallow water)
+                    equations. The model is based on a finite-volume discretization on unstructured
+                    triangular meshes, making it suitable for domains with complex geometries.
+                </p>
+                <p>
+                    The code also includes the modelling of pollutant transport and diffusion.
+                    It provides a framework for studying the interaction between hydrodynamic flow
+                    fields and the dispersion of transported substances in shallow-water environments.
+                </p>
+            </article>
+
+            <article class="block">
+                <h2>2. RBF-FD Methods for Fluid Mechanics and Heat Transfer</h2>
+                <p>
+                    A meshless numerical framework based on Radial Basis Function-generated Finite
+                    Differences (RBF-FD) is being developed for the numerical solution of partial
+                    differential equations arising in fluid mechanics and heat transfer.
+                    The method approximates spatial differential operators directly from scattered
+                    nodes, without requiring a conventional mesh connectivity.
+                </p>
+                <p>
+                    Applications include the simulation of fluid flow and heat transfer in cavities,
+                    particularly natural convection problems and configurations involving complex
+                    geometries. The framework is intended to provide flexibility in node placement
+                    and to support the treatment of coupled momentum and energy equations.
+                </p>
+            </article>
+
+            <article class="block">
+                <h2>3. RBF-FD Simulation of Shallow Water Flows and Pollutant Transport</h2>
+                <p>
+                    This research code applies meshless RBF-FD discretization to the two-dimensional
+                    shallow water equations coupled with an advection-diffusion equation for pollutant
+                    transport. It is designed to investigate free-surface flows in domains with
+                    complex geometries and variable bathymetry.
+                </p>
+                <p>
+                    Particular attention is given to challenging flow features, such as steep
+                    gradients and shock waves generated by discontinuities in the flow or bottom
+                    topography. Artificial-viscosity techniques are incorporated to improve numerical
+                    stability and control non-physical oscillations while preserving the main flow
+                    structures.
+                </p>
+            </article>
+
+            <article class="block">
+                <h2>4. Numerical Modelling of Heat Transfer in Walls with Phase Change Materials</h2>
+                <p>
+                    A finite-difference code is developed to investigate transient heat transfer
+                    through multilayer building walls incorporating phase change materials (PCMs).
+                    The model aims to describe heat storage and release associated with the latent
+                    heat of phase transition and to assess the influence of PCM properties and
+                    positioning within the wall.
+                </p>
+                <p>
+                    The numerical formulation uses an enthalpy-based approach to account for phase
+                    change and follows the temporal evolution of temperature and heat flux through
+                    the different layers. This tool is intended for the parametric study and
+                    multi-criteria optimization of wall configurations for improved building
+                    thermal performance.
+                </p>
+            </article>
+        </section>
     </main>
 </body>
 </html>
