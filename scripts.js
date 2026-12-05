@@ -1,20 +1,32 @@
-document.addEventListener('DOMContentLoaded', function() {
-    const menuToggle = document.querySelector('.menu-toggle');
-    const nav = document.querySelector('nav');
+/* Accessible responsive navigation */
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.querySelector(".menu-toggle");
+  const nav = document.querySelector("nav");
+  if (!toggle || !nav) return;
 
-    menuToggle.addEventListener('click', function() {
-        nav.classList.toggle('active');
-    });
+  const closeMenu = () => {
+    nav.classList.remove("active");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Open navigation menu");
+    toggle.textContent = "☰";
+  };
 
-    const menuItems = document.querySelectorAll('.menu-item');
-    menuItems.forEach(item => {
-        item.addEventListener('click', function(event) {
-            event.preventDefault();
-            const submenu = this.querySelector('.submenu');
-            const isExpanded = this.getAttribute('aria-expanded') === 'true';
+  toggle.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("active");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+    toggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+    toggle.textContent = isOpen ? "×" : "☰";
+  });
 
-            this.setAttribute('aria-expanded', !isExpanded);
-            submenu.style.display = isExpanded ? 'none' : 'block';
-        });
-    });
+  nav.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") closeMenu();
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 720) closeMenu();
+  });
 });
