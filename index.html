@@ -3,62 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Academic website of Chaabelasri Elmiloud, researcher in computational fluid mechanics, heat transfer, numerical methods and scientific computing at Mohammed Premier University, Oujda.">
-  <title>Chaabelasri Elmiloud | Academic Website</title>
+  <meta name="description" content="Academic website of Prof. Elmiloud Chaabelasri, researcher in computational fluid mechanics, free-surface flows, heat transfer and numerical methods at Mohammed Premier University, Oujda.">
+  <meta name="theme-color" content="#102653">
+  <title>Prof. Elmiloud Chaabelasri | Academic Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="scripts.js" defer></script>
 </head>
 <body id="top">
   <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
-  <nav>
-    <div>
-      <h2>Pr. Chaabelasri</h2>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a class="brand-mark" href="index.html" aria-label="Home">
+        <span class="brand-seal">EC</span>
+        <span class="brand-copy"><strong>Prof. Elmiloud Chaabelasri</strong><small>UMP · Oujda</small></span>
+      </a>
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="about.html">Profile</a></li>
         <li><a href="recherche.html">Research</a></li>
         <li><a href="publications.html">Publications</a></li>
-        <li><a href="people.html">People</a></li>
+        <li><a href="people.html">Team</a></li>
         <li><a href="codes.html">Codes</a></li>
-        <li><a href="cours.html">Courses [Fr]</a></li>
+        <li><a href="cours.html">Teaching</a></li>
       </ul>
     </div>
-    <div class="nav-footer"><p>&copy; 2026 Pr. Chaabelasri</p></div>
   </nav>
 
   <main class="home-page">
     <header class="home-hero">
-      <div class="hero-copy">
-        <span class="eyebrow">ACADEMIC WEBSITE · MOHAMMED PREMIER UNIVERSITY</span>
-        <h1>Chaabelasri <span>Elmiloud</span></h1>
-        <p class="hero-role">Associate Professor (HDR) · Department of Physics</p>
-        <p class="hero-location">Faculty of Sciences, Oujda, Morocco</p>
-        <p class="hero-summary">Research in computational fluid mechanics, free-surface flows, heat transfer and numerical methods. Developing reliable numerical tools for complex physical systems and energy applications.</p>
-        <div class="hero-actions">
-          <a class="action-primary" href="recherche.html">Explore my research <span aria-hidden="true">↗</span></a>
-          <a class="action-secondary" href="publications.html">View publications</a>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="hero-kicker">MOHAMMED PREMIER UNIVERSITY · MOROCCO</span>
+          <h1>Prof. Elmiloud<br><span>Chaabelasri</span></h1>
+          <p class="hero-role">Associate Professor (HDR) · Mechanics & Energy</p>
+          <p class="hero-affiliation">Department of Physics · Faculty of Sciences, Oujda</p>
+          <p class="hero-summary">Research in computational fluid mechanics, free-surface flows, heat transfer and numerical methods. Developing numerical approaches and scientific tools for complex physical systems.</p>
+          <a class="hero-contact" href="mailto:e.chaabelasri@ump.ac.ma"><span aria-hidden="true">✉</span> Contact me</a>
         </div>
-      </div>
-      <div class="hero-visual" aria-label="Scientific illustration of fluid flow and heat transfer">
-        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="visual-core"><span>CFD</span><small>NUMERICAL<br>MODELLING</small></div>
-        <span class="visual-tag tag-flow">FLUID FLOW</span>
-        <span class="visual-tag tag-heat">HEAT TRANSFER</span>
-        <span class="visual-tag tag-method">RBF-FD</span>
+        <div class="hero-portrait-wrap">
+          <div class="hero-portrait" role="img" aria-label="Initials EC, profile portrait placeholder">
+            <span>EC</span>
+          </div>
+          <span class="portrait-caption">MECHANICS · ENERGY · NUMERICAL MODELLING</span>
+        </div>
+        <div class="hero-shortcuts">
+          <a class="shortcut-card" href="cours.html"><span class="shortcut-icon">▤</span><span><small>TEACHING</small><strong>Courses & resources</strong></span><b>↗</b></a>
+          <a class="shortcut-card" href="recherche.html"><span class="shortcut-icon">⌘</span><span><small>RESEARCH</small><strong>Scientific projects</strong></span><b>↗</b></a>
+          <a class="shortcut-card" href="codes.html"><span class="shortcut-icon">⌁</span><span><small>SCIENTIFIC TOOLS</small><strong>Numerical codes</strong></span><b>↗</b></a>
+          <a class="shortcut-card" href="about.html"><span class="shortcut-icon">◎</span><span><small>BIOGRAPHY</small><strong>Academic profile</strong></span><b>↗</b></a>
+        </div>
       </div>
     </header>
 
-    <section class="home-metrics" aria-label="Research profile at a glance">
-      <div><strong>57</strong><span>Scopus-indexed publications</span></div>
-      <div><strong>42</strong><span>Publications in the last six years</span></div>
-      <div><strong>4</strong><span>Core research directions</span></div>
-      <div><strong>UMP</strong><span>Oujda · Morocco</span></div>
+    <section class="highlights-section">
+      <div class="section-title">
+        <span class="section-kicker">SCIENTIFIC PROFILE</span>
+        <h2>Highlights</h2>
+        <span class="gold-rule"></span>
+        <p>Research, numerical modelling and academic activities</p>
+      </div>
+      <div class="highlight-grid">
+        <article class="highlight-card"><strong>57</strong><span>Scopus-indexed publications</span></article>
+        <article class="highlight-card"><strong>42</strong><span>Publications during the last six years</span></article>
+        <article class="highlight-card"><strong>4</strong><span>Core research directions</span></article>
+        <article class="highlight-card"><strong>UMP</strong><span>Oujda · Morocco</span></article>
+      </div>
     </section>
 
-    <section class="home-section">
+    <section class="home-research-section">
       <div class="section-heading">
-        <div><span class="eyebrow">SCIENTIFIC ACTIVITIES</span><h2>Research at the intersection of<br>fluids, energy and computation</h2></div>
-        <a class="text-link" href="recherche.html">All research areas <span aria-hidden="true">→</span></a>
+        <div><span class="section-kicker">RESEARCH AREAS</span><h2>Exploring fluid mechanics<br>and thermal sciences</h2></div>
+        <a class="text-link" href="recherche.html">View all research <span aria-hidden="true">→</span></a>
       </div>
       <div class="research-preview-grid">
         <a class="research-preview" href="recherche.html#shallow-water"><span class="preview-index">01 / HYDRODYNAMICS</span><h3>Free-surface flows</h3><p>Shallow-water equations, coastal hydrodynamics and pollutant transport in aquatic environments.</p><span class="preview-arrow">↗</span></a>
@@ -68,26 +86,16 @@
       </div>
     </section>
 
-    <section class="home-lower-grid">
-      <article class="feature-panel">
-        <span class="eyebrow">SELECTED SCIENTIFIC OUTPUT</span>
-        <h2>From mathematical models<br>to practical applications</h2>
-        <p>My work combines the formulation of physical models, the design of numerical schemes and their implementation in scientific computing codes.</p>
-        <a class="text-link" href="codes.html">Discover research codes <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="feature-panel feature-panel-light">
-        <span class="eyebrow">TEACHING & SUPERVISION</span>
-        <h2>Sharing knowledge<br>and scientific tools</h2>
-        <p>Course materials, exercises, corrected examinations and programming resources for physics students.</p>
-        <a class="text-link" href="cours.html">Access teaching resources <span aria-hidden="true">→</span></a>
-      </article>
+    <section class="home-bottom-panels">
+      <article><span class="section-kicker">SCIENTIFIC OUTPUT</span><h2>From mathematical models to practical applications</h2><p>Physical modelling, numerical schemes and scientific computing implementations.</p><a class="text-link" href="publications.html">Browse publications →</a></article>
+      <article><span class="section-kicker">TEACHING & SUPERVISION</span><h2>Sharing knowledge and scientific tools</h2><p>Course materials, exercises, corrected examinations and programming resources.</p><a class="text-link" href="cours.html">Access teaching resources →</a></article>
     </section>
 
-    <section class="contact-strip">
-      <div><span class="eyebrow">GET IN TOUCH</span><h2>Academic contact</h2><p>Department of Physics · Faculty of Sciences · Mohammed Premier University</p></div>
-      <div class="contact-details"><a href="mailto:e.chaabelasri@ump.ac.ma">e.chaabelasri@ump.ac.ma</a><span>Oujda 60000, Morocco</span><span>+212 536500601/2</span></div>
-    </section>
-    <footer class="site-footer"><span>© 2026 Chaabelasri Elmiloud</span><span>Mohammed Premier University · Oujda, Morocco</span><a href="#top">Back to top ↑</a></footer>
+    <footer class="site-footer">
+      <div><strong>Prof. Elmiloud Chaabelasri</strong><span>Department of Physics · Faculty of Sciences · Mohammed Premier University</span></div>
+      <div class="footer-contact"><a href="mailto:e.chaabelasri@ump.ac.ma">e.chaabelasri@ump.ac.ma</a><span>Oujda 60000, Morocco</span></div>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </main>
 </body>
 </html>
