@@ -344,3 +344,35 @@ nav:not(.site-nav) .nav-footer{display:none}
  nav:not(.site-nav) ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
  nav:not(.site-nav) ul li a{padding:9px 10px}
 }
+
+
+/* Slightly larger, more comfortable typography */
+body{font-size:16px}
+p,li{font-size:1.02rem;line-height:1.75}
+nav.site-nav ul li a,nav:not(.site-nav) ul li a{font-size:.80rem}
+.brand-copy strong{font-size:.88rem}
+.brand-copy small{font-size:.63rem}
+.hero-role{font-size:1rem}
+.hero-affiliation{font-size:.9rem}
+.hero-summary{font-size:.96rem;line-height:1.8}
+.hero-kicker{font-size:.64rem}
+.hero-contact{font-size:.84rem}
+.shortcut-card small{font-size:.59rem}
+.shortcut-card strong{font-size:.86rem}
+.section-title p{font-size:.92rem}
+.highlight-card strong{font-size:1.9rem}
+.highlight-card span{font-size:.82rem}
+.home-research-section .research-preview p{font-size:.91rem;line-height:1.7}
+.home-bottom-panels p{font-size:.96rem;line-height:1.75}
+.site-footer{font-size:.82rem}
+.site-footer strong{font-size:1rem}
+@media(max-width:900px){
+ nav.site-nav ul li a,nav:not(.site-nav) ul li a{font-size:.77rem}
+}
+@media(max-width:700px){
+ nav.site-nav ul li a,nav:not(.site-nav) ul li a{font-size:.84rem}
+ .hero-summary{font-size:.94rem}
+ .shortcut-card small{font-size:.57rem}
+ .shortcut-card strong{font-size:.78rem}
+ .highlight-card span{font-size:.8rem}
+}
