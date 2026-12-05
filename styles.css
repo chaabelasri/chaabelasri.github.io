@@ -312,3 +312,35 @@ main.home-page{width:100%;max-width:none;margin:0;padding:0 0 0}
  .home-bottom-panels{grid-template-columns:1fr;width:calc(100% - 38px);margin-bottom:38px}
  .site-footer{align-items:flex-start;flex-direction:column;padding:24px 20px}
 }
+
+
+/* Shared inner-page styling to keep the reference theme consistent */
+nav:not(.site-nav){position:sticky;top:0;z-index:1000;width:100%;min-height:68px;height:auto;padding:12px max(22px,calc((100vw - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff;color:#17233d;box-shadow:0 3px 16px rgba(12,27,59,.08);backdrop-filter:none}
+nav:not(.site-nav)>div:first-child{display:flex;align-items:center;gap:22px;min-width:0}
+nav:not(.site-nav) h2{margin:0;color:#17233d;font-family:"Playfair Display",Georgia,serif;font-size:.95rem}
+nav:not(.site-nav) ul{display:flex;align-items:center;gap:3px;margin:0;padding:0;list-style:none}
+nav:not(.site-nav) ul li a{display:block;padding:8px 10px;border-radius:6px;color:#626879;font-size:.73rem;font-weight:600;white-space:nowrap}
+nav:not(.site-nav) ul li a:hover,nav:not(.site-nav) ul li a[aria-current=page]{background:#f3eee3;color:#102653}
+nav:not(.site-nav) .nav-footer{display:none}
+.intro{border:0;border-radius:0;background:linear-gradient(115deg,#102653 0%,#102653 58%,#0d1e49 100%);box-shadow:none}
+.intro:after{border-color:rgba(215,183,101,.2);box-shadow:0 0 0 38px rgba(255,255,255,.025),0 0 0 78px rgba(255,255,255,.018)}
+.intro h1{font-family:"Playfair Display",Georgia,serif}
+.intro p{color:#d4dbea}
+.intro .institution{color:#d7b765}
+.container>h2,.container>h3,.block h2,.block h3{font-family:"Playfair Display",Georgia,serif}
+.block{border-color:#e7e1d6;border-radius:10px;box-shadow:0 4px 16px rgba(20,38,77,.04)}
+.pdf-link{border-color:#e6d8b9;background:#faf6ed;color:#72551e}
+.pdf-link:hover{border-color:#c49a45;background:#f3ead7}
+@media(max-width:980px){
+ nav:not(.site-nav){padding:12px 20px;flex-wrap:wrap}
+ nav:not(.site-nav)>div:first-child{gap:12px;flex-wrap:wrap}
+ nav:not(.site-nav) ul{flex-wrap:wrap}
+}
+@media(max-width:700px){
+ nav:not(.site-nav){position:fixed;top:0;left:0;right:0;display:block;padding:16px 18px 20px;transform:translateY(-110%);transition:transform .25s ease;background:#fff}
+ nav:not(.site-nav).active{transform:translateY(0)}
+ nav:not(.site-nav)>div:first-child{display:block;padding-right:48px}
+ nav:not(.site-nav) h2{margin:0 0 12px}
+ nav:not(.site-nav) ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
+ nav:not(.site-nav) ul li a{padding:9px 10px}
+}
