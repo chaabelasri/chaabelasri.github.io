@@ -1,58 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research - Pr. Chaabelasri</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="scripts.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Research themes of Chaabelasri Elmiloud: shallow-water hydrodynamics, RBF-FD meshless methods, computational heat transfer and phase change materials.">
+  <title>Research | Chaabelasri Elmiloud</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js" defer></script>
 </head>
-<body>
-    <!-- Bouton pour le menu mobile -->
-    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+<body id="top">
+  <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+  <nav><div><h2>Pr. Chaabelasri</h2><ul>
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+    <li><a href="recherche.html" aria-current="page">Research</a></li><li><a href="publications.html">Publications</a></li>
+    <li><a href="people.html">People</a></li><li><a href="codes.html">Codes</a></li><li><a href="cours.html">Courses [Fr]</a></li>
+  </ul></div><div class="nav-footer"><p>&copy; 2026 Pr. Chaabelasri</p></div></nav>
 
-    <nav>
-        <div>
-            <h2>Pr. Chaabelasri</h2>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="recherche.html">Research</a></li>
-				<li><a href="publications.html">Publications</a></li>
-                <li><a href="people.html">People</a></li>
-                <li><a href="codes.html">Codes</a></li>
-				<li><a href="cours.html">Courses [Fr]</a></li>
-            </ul>
+  <main class="research-page">
+    <header class="page-hero research-hero">
+      <span class="eyebrow">RESEARCH PROFILE</span>
+      <h1>Understanding complex flows.<br><span>Advancing numerical methods.</span></h1>
+      <p>My research focuses on numerical modelling of fluid mechanics and heat transfer, with particular attention to meshless discretizations, free-surface flows and thermal-energy applications.</p>
+      <div class="hero-keywords"><span>Computational fluid dynamics</span><span>Numerical PDEs</span><span>Scientific computing</span></div>
+    </header>
+
+    <section class="research-overview">
+      <div class="section-heading"><div><span class="eyebrow">RESEARCH DIRECTIONS</span><h2>Four complementary areas</h2></div><p>Physical modelling, numerical analysis and computational implementation.</p></div>
+
+      <article class="research-area" id="shallow-water">
+        <div class="area-number">01</div><div class="area-content">
+          <span class="area-kicker">HYDRODYNAMICS · ENVIRONMENT</span>
+          <h2>Shallow-water flows and pollutant transport</h2>
+          <p>Development and application of numerical models for free-surface flows governed by the Saint-Venant equations. These models are used to investigate hydrodynamic behaviour in shallow coastal and lagoon environments, including the Nador Lagoon and the Bay of Tangier.</p>
+          <p>Related work addresses the transport and diffusion of passive pollutants, with attention to the interaction between flow fields, bathymetry and complex domain geometries.</p>
+          <div class="topic-tags"><span>Saint-Venant equations</span><span>Finite-volume methods</span><span>Advection–diffusion</span><span>Coastal hydrodynamics</span></div>
         </div>
-        <div class="nav-footer">
-            <p>&copy; 2025 Pr. Chaabelasri</p>
+        <div class="area-graphic graphic-water" aria-hidden="true"><div class="wave-line wave-a"></div><div class="wave-line wave-b"></div><div class="wave-line wave-c"></div><span>η · h · u</span></div>
+      </article>
+
+      <article class="research-area" id="meshless">
+        <div class="area-number">02</div><div class="area-content">
+          <span class="area-kicker">NUMERICAL ANALYSIS · MESHLESS COMPUTING</span>
+          <h2>RBF-FD methods for partial differential equations</h2>
+          <p>Design and implementation of meshless numerical schemes based on radial basis function-generated finite differences (RBF-FD). Spatial differential operators are approximated directly from scattered nodes, providing flexibility when dealing with irregular domains and complex geometries.</p>
+          <p>Applications include shallow-water models, fluid flow and coupled heat-transfer problems. Current methodological interests include stability, node distributions, shape parameters and artificial-viscosity techniques for challenging flow regimes.</p>
+          <div class="topic-tags"><span>RBF-FD</span><span>Scattered nodes</span><span>Radial basis functions</span><span>Stability</span></div>
         </div>
-    </nav>
-    
-    <main>
-        <header class="intro">
-            <h1>Chaabelasri Elmiloud</h1>
-            <p>Professor at the Department of Physics<br><span class="institution">Mohammed Premier University</span></p>
-            <p>Fluid Mechanics, Heat Transfer, Numerical Methods, Scientific Computing</p>
-        </header>
-        <section class="container">
-            <article class="block">
-                <h2>Research</h2>
-				<p><span class="year">1- </span> 
-				   <span class="title">Finite Volume Methods for Shallow Water Equations</span><br>
-				   <span class="institution">I develop numerical schemes based on the finite volume method for solving the shallow water equations. These approaches are applied to real-world cases, such as the Nador Lagoon and the Bay of Tangier, in order to simulate hydrodynamic behavior and analyze environmental exchanges at different spatial and temporal scales.</span>
-				</p>
+        <div class="area-graphic graphic-nodes" aria-hidden="true"><div class="node-cloud"></div><span>RBF-FD</span></div>
+      </article>
 
-				<p><span class="year">2- </span> 
-				   <span class="title">Meshless Methods for Hydrodynamics and Heat Transfer</span><br>
-				   <span class="institution">I design and implement meshless numerical methods to address complex systems governed by the shallow water equations and the Navier–Stokes equations. These methods are particularly well suited to modeling heat transfer phenomena in complex geometries, offering a flexible and robust alternative to traditional methods.</span>
-				</p>
+      <article class="research-area" id="thermal">
+        <div class="area-number">03</div><div class="area-content">
+          <span class="area-kicker">THERMAL SCIENCES · CFD</span>
+          <h2>Computational heat transfer and thermal systems</h2>
+          <p>Numerical investigation of heat-transfer processes in fluid systems, including natural convection in cavities and configurations involving complex geometries. The work combines governing transport equations, numerical discretization and computational simulation.</p>
+          <p>CFD-based studies also address the thermal performance and design of energy-related devices, including solar absorbers and heat exchangers.</p>
+          <div class="topic-tags"><span>Convection</span><span>Navier–Stokes equations</span><span>Energy equation</span><span>Thermal systems</span></div>
+        </div>
+        <div class="area-graphic graphic-thermal" aria-hidden="true"><div class="thermal-frame"><i></i><i></i><i></i><i></i><i></i></div><span>∇T · q</span></div>
+      </article>
 
-				<p><span class="year">3- </span> 
-				   <span class="title">Design and Optimization of Thermal Systems using CFD</span><br>
-				   <span class="institution">My research also focuses on the innovative design and optimization of thermal systems, particularly solar absorbers and heat exchangers. Through computational fluid dynamics (CFD) simulations, I evaluate and enhance the thermal performance of these devices, with the aim of proposing more efficient and sustainable solutions in the fields of energy and heat transfer.</span>
-				</p>
-            </article>
-    </main>
+      <article class="research-area" id="pcm">
+        <div class="area-number">04</div><div class="area-content">
+          <span class="area-kicker">BUILDING PHYSICS · THERMAL STORAGE</span>
+          <h2>Phase change materials in building envelopes</h2>
+          <p>Transient heat transfer through multilayer walls incorporating phase change materials (PCMs). Enthalpy-based numerical modelling is used to describe latent heat storage and release, and to examine the influence of PCM properties and positioning within the wall.</p>
+          <p>The broader objective is to support the multi-criteria assessment and optimization of wall configurations for improved thermal comfort and building energy performance.</p>
+          <div class="topic-tags"><span>Enthalpy method</span><span>Finite differences</span><span>Latent heat</span><span>Thermal optimization</span></div>
+        </div>
+        <div class="area-graphic graphic-wall" aria-hidden="true"><div class="wall-layers"><i></i><i></i><i></i><i></i></div><span>PCM</span></div>
+      </article>
+    </section>
+
+    <section class="method-panel">
+      <span class="eyebrow">RESEARCH APPROACH</span><h2>From physical equations<br>to numerical experiments</h2>
+      <div class="method-steps"><div><b>01</b><strong>Physical modelling</strong><span>Governing equations, assumptions and boundary conditions.</span></div><div><b>02</b><strong>Numerical methods</strong><span>Discretization, stability and verification.</span></div><div><b>03</b><strong>Implementation</strong><span>Scientific codes and computational experiments.</span></div><div><b>04</b><strong>Applications</strong><span>Analysis of fluid and thermal systems.</span></div></div>
+    </section>
+    <section class="research-bottom"><div><span class="eyebrow">RELATED OUTPUT</span><h2>Research publications and scientific codes</h2><p>Explore the publications and numerical tools associated with these research directions.</p></div><div><a class="action-primary" href="publications.html">Publications ↗</a><a class="action-secondary" href="codes.html">Research codes</a></div></section>
+    <footer class="site-footer"><span>© 2026 Chaabelasri Elmiloud</span><span>Mohammed Premier University · Oujda, Morocco</span><a href="#top">Back to top ↑</a></footer>
+  </main>
 </body>
 </html>
